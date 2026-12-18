@@ -1,0 +1,24 @@
+# Compiled binaries
+reduction
+*.o
+*.out
+*.exe
+*.so
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# CUDA generated files
+*.ptx
+*.cubin
+*.fatbin
+
+# Temporary files
+*.tmp
+*.log
