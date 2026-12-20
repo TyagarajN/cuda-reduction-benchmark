@@ -15,7 +15,7 @@ do {                                                     \
 } while (0)
 
 constexpr int THREADS = 256;
-constexpr int N = 1000;
+constexpr int N = 100;
 constexpr int RUNS = 100;
 
 float cpu_reduce(const float* input, int n)
